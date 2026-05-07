@@ -1,0 +1,80 @@
+/* style.css */
+:root {
+    --military-green: #2d3326;
+    --sand: #c2b280;
+    --dark-bg: #1a1d17;
+    --slate: #4a4e4d;
+    --text-main: #e0e0e0;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--text-main);
+    font-family: 'Courier New', Courier, monospace; /* Arxiv havası üçün */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.converter-card {
+    background-color: var(--military-green);
+    padding: 2.5rem;
+    border-radius: 4px; /* Kəskin kənarlar daha professional görünür */
+    border: 2px solid var(--slate);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    width: 350px;
+}
+
+h1 {
+    color: var(--sand);
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 1px solid var(--slate);
+    padding-bottom: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    background: var(--dark-bg);
+    border: 1px solid var(--sand);
+    color: var(--sand);
+    font-weight: bold;
+    margin: 20px 0;
+    box-sizing: border-box;
+}
+
+.rate-box {
+    background: rgba(0,0,0,0.2);
+    padding: 10px;
+    margin: 5px 0;
+    display: flex;
+    justify-content: space-between;
+    border-left: 3px solid var(--sand);
+}
+
+button {
+    background-color: var(--sand);
+    color: var(--military-green);
+    border: none;
+    width: 100%;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #d4c491;
+    letter-spacing: 1px;
+}
+
+#status-msg {
+    font-size: 0.7rem;
+    color: var(--slate);
+    text-align: center;
+}
